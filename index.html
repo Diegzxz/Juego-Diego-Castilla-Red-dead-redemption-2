@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Frontera Roja</title>
+  <link href="https://fonts.googleapis.com/css2?family=Rye&family=Crimson+Text:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <main id="juego">
+    <canvas id="lienzo" width="960" height="540"></canvas>
+    <div id="rotulos"></div>
+
+    <div id="hud" hidden>
+      <div class="tarjeta izq">
+        <div>Vida <span class="barra"><i id="vida" class="roja"></i></span></div>
+        <div>Caballo <span class="barra"><i id="energia" class="dorada"></i></span></div>
+        <div><span id="arma"></span> · Tónicos: <span id="tonicos"></span></div>
+      </div>
+      <div class="tarjeta der">
+        <div id="dinero"></div>
+        <div id="mision"></div>
+      </div>
+      <div id="aviso" hidden></div>
+      <div id="mensaje" hidden></div>
+    </div>
+
+    <div id="duelo" hidden>
+      <div class="tarjeta ficha izq"><b id="nombreJugador"></b><span class="barra"><i id="vidaJugador" class="roja"></i></span><small id="vidaJugadorTxt"></small></div>
+      <div class="tarjeta ficha der"><b id="nombreRival"></b><span class="barra"><i id="vidaRival" class="roja"></i></span><small id="vidaRivalTxt"></small></div>
+      <div class="consola">
+        <p id="mensajeDuelo"></p>
+        <div id="barraMira"><span></span><i id="mira"></i></div>
+        <div class="fila">
+          <button data-accion="disparar">1. Disparar</button>
+          <button data-accion="apuntar">2. Apuntar</button>
+          <button data-accion="cubrirse">3. Cubrirse</button>
+          <button data-accion="recargar">4. Recargar</button>
+          <button data-accion="tonico">5. Tónico (<span id="cuantosTonicos"></span>)</button>
+          <button data-accion="huir">Huir</button>
+          <button data-accion="salir" hidden>Continuar</button>
+        </div>
+      </div>
+    </div>
+
+    <section id="panel" hidden></section>
+  </main>
+
+  <!-- Orden: interfaces, modelo, vista, controlador -->
+  <script src="js/interfaces/Interfaz.js"></script>
+  <script src="js/interfaces/Interactuable.js"></script>
+  <script src="js/interfaces/Observador.js"></script>
+  <script src="js/modelo/Entidad.js"></script>
+  <script src="js/modelo/Personaje.js"></script>
+  <script src="js/modelo/Arma.js"></script>
+  <script src="js/modelo/Jugador.js"></script>
+  <script src="js/modelo/NPC.js"></script>
+  <script src="js/modelo/Forajido.js"></script>
+  <script src="js/modelo/Caballo.js"></script>
+  <script src="js/modelo/Mapa.js"></script>
+  <script src="js/modelo/Duelo.js"></script>
+  <script src="js/modelo/Mision.js"></script>
+  <script src="js/vista/Renderizador.js"></script>
+  <script src="js/vista/VistaMundo.js"></script>
+  <script src="js/vista/VistaDuelo.js"></script>
+  <script src="js/vista/VistaHUD.js"></script>
+  <script src="js/vista/VistaPanel.js"></script>
+  <script src="js/controlador/ControladorBase.js"></script>
+  <script src="js/controlador/ControladorExploracion.js"></script>
+  <script src="js/controlador/ControladorCaballo.js"></script>
+  <script src="js/controlador/ControladorDialogo.js"></script>
+  <script src="js/controlador/ControladorDuelo.js"></script>
+  <script src="js/controlador/ControladorTienda.js"></script>
+  <script src="js/controlador/ControladorEntrada.js"></script>
+  <script src="js/controlador/ControladorGuardado.js"></script>
+  <script src="js/controlador/FabricaPersonajes.js"></script>
+  <script src="js/controlador/ControladorJuego.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
