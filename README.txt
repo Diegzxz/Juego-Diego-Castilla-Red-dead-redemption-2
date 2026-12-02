@@ -3,7 +3,6 @@ Proyecto final - Juego 2D del oeste inspirado en Red Dead Redemption 2.
 Proyecto académico sin fines comerciales. No usa imágenes, audio ni código
 del juego original: todos los gráficos se dibujan con código propio.
 
-ENLACES  (completar antes de entregar)
 ENLACES
   Repositorio GitHub : https://github.com/Diegzxz/Juego-Diego-Castilla-Red-dead-redemption-2
   Juego desplegado   : https://diegzxz.github.io/Juego-Diego-Castilla-Red-dead-redemption-2/
